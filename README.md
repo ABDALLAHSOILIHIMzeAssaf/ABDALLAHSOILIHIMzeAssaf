@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/profile-banner.png" alt="Mzé ABDALLAH — Développeur Web & Logiciel | IA · Full Stack" width="100%" />
+  <img src="assets/github-banner-2560x1280.png" alt="Software & AI Developer" width="100%" />
 </div>
 
 <div align="center">
