@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/github-banner-2560x1280.png" alt="Software & AI Developer" width="100%" />
+  <img src="assets/banniere-github-fr-2560x1280.png" alt="Développeur logiciel & IA" width="100%" />
 </div>
 
 <div align="center">
