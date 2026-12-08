@@ -1,1 +1,9 @@
-<div align="center"> <img src="assets/profile-banner.png" alt="Mzé ABDALLAH — Développeur Web & Logiciel | IA · Full Stack" width="100%" /> </div> <div align="center"> <a href="https://mze-assaf.netlify.app" target="_blank"> <img src="https://img.shields.io/badge/Portfolio-Visit%20my%20website-87CEEB?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Portfolio" /> </a> <a href="https://linkedin.com/in/mze-assaf" target="_blank"> <img <a href="mailto:mze.abdallahsoilihi@gmail.com"> <img src="https://img.shields.io/badge/Email-Contact%20me-555555?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /> </a> <div>
+<div align="center"> 
+  <img src="assets/profile-banner.png" alt="Mzé ABDALLAH — Développeur Web & Logiciel | IA · Full Stack" width="100%" /> 
+</div> 
+<div align="center"> 
+  <p>PORTFOLIO : <a href="mze-assaf.netlify.app" alt="mze-assaf.netlify.app">mze-assaf.netlify.app</a></p> 
+</div> 
+
+
+
