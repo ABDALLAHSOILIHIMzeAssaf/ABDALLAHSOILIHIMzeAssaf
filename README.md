@@ -3,6 +3,8 @@
 </div> 
 <div align="center"> 
   <p>PORTFOLIO : <a href="mze-assaf.netlify.app" alt="mze-assaf.netlify.app">mze-assaf.netlify.app</a></p> 
+  <p>LINKEDIN : <a href="linkedin.com/in/mze-assaf" alt="linkedin.com/in/mze-assaf">linkedin.com/in/mze-assaf</a></p>
+  <p>E-MAIL : <a href="mailto:mze.abdallahsoilihi@gmail.com" alt="mze.abdallahsoilihi@gmail.com">mze.abdallahsoilihi@gmail.com</a></p>
 </div> 
 
 
