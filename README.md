@@ -2,6 +2,8 @@
   <img src="assets/banniere-github-fr-2560x1280.png" alt="Développeur logiciel & IA" width="100%" />
 </div>
 
+<br>
+
 <div align="center">
   <table>
     <tr>
