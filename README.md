@@ -22,5 +22,4 @@
       </td>
     </tr>
   </table>
-  <sub>Icônes par <a href="https://icons8.com">Icons8</a></sub>
 </div>
